@@ -4,4 +4,5 @@ node_modules
 .nycrc
 src/logs
 src/pacts
+package-lock.json
 /.vs/slnx.sqlite
