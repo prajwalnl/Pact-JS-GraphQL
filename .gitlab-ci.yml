@@ -3,8 +3,9 @@ stages:
 
 UaDev:
   stage: Test
-  image: node:17-alpine3.14
+  image: node:14-alpine
   script:
+    - ls
     - node -v
     - npm -v
     - npm install
