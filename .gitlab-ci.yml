@@ -7,7 +7,7 @@ UaDev:
   script:
     - ls
     - apt update
-    - apt install curl
+    - apt install curl -y
     - curl -sL https://deb.nodesource.com/setup_14.x | bash -
     - sudo apt -y install nodejs
     - node -v
