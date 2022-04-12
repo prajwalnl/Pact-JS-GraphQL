@@ -1,0 +1,17 @@
+stages:
+  - Test
+
+UaDev:
+  stage: Test
+  image: node:17-alpine3.14
+  script:
+    - node -v
+    - npm -v
+    - npm install
+    - npm run consumer
+    - npm run provider
+  artifacts:
+    when: always
+    paths:
+      - src/pacts
+      - src/log
