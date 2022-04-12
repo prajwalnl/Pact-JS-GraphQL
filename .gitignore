@@ -1,0 +1,7 @@
+.nyc_output
+.vscode
+node_modules
+.nycrc
+src/logs
+src/pacts
+/.vs/slnx.sqlite
