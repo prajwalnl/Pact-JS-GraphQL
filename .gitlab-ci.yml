@@ -1,7 +1,7 @@
 stages:
   - Test
 
-UaDev:
+Pact-GraphQL:
   stage: Test
   image: ubuntu:20.04
   script:
