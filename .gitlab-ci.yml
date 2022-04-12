@@ -3,9 +3,12 @@ stages:
 
 UaDev:
   stage: Test
-  image: node:14-alpine
+  image: ubuntu:20.04
   script:
     - ls
+    - apt update
+    - curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
+    - sudo apt -y install nodejs
     - node -v
     - npm -v
     - npm install
