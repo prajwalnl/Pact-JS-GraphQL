@@ -1,0 +1,22 @@
+stages:
+  - Test
+
+Pact-GraphQL:
+  stage: Test
+  image: ubuntu:20.04
+  script:
+    - ls
+    - apt update
+    - apt install curl -y
+    - curl -sL https://deb.nodesource.com/setup_14.x | bash -
+    - apt -y install nodejs
+    - node -v
+    - npm -v
+    - npm install
+    - npm run consumer
+    - npm run provider
+  artifacts:
+    when: always
+    paths:
+      - src/pacts
+      - src/logs
