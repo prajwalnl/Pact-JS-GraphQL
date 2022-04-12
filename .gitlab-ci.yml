@@ -19,4 +19,4 @@ Pact-GraphQL:
     when: always
     paths:
       - src/pacts
-      - src/log
+      - src/logs
