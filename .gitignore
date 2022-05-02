@@ -5,4 +5,3 @@ node_modules
 src/logs
 src/pacts
 package-lock.json
-/.vs/slnx.sqlite
