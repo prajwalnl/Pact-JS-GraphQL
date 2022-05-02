@@ -1,8 +1,29 @@
 stages:
-  - Test
+  - build
+  - test
+
+docker-build:
+  stage: build
+  services:
+    - docker:dind
+  image: docker:latest
+  before_script:
+    - docker login -u gitlab-ci-token -p $CI_JOB_TOKEN $CI_REGISTRY
+  script:
+    - |
+      docker build \
+      -t $CI_REGISTRY_IMAGE:latest \
+      . \
+      --label "build-date=$(date +%Y-%m-%d-%H-%M)" \
+      --label "git-sha=$CI_COMMIT_SHA" \
+      --label "git-branch=$CI_COMMIT_REF_NAME" \
+      --label "build-number=$CI_PIPELINE_IID"
+    - docker push $CI_REGISTRY_IMAGE:latest
+  only:
+    - docker-image
 
 Pact-GraphQL:
-  stage: Test
+  stage: test
   image: ubuntu:20.04
   script:
     - ls
