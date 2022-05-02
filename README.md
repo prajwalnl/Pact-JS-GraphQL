@@ -1,7 +1,5 @@
 # GraphQL + Pact
 
-Implemented ACES Query and simplified project structure.
-
 Build npm
 ```
 npm install
@@ -13,7 +11,7 @@ Consumer: npm run consumer
 Provider: npm run provider
 ```
 ```
-node version used: 14.17.3
-npm version used: 6.14.13
+node version used: v16.14.2
+npm version used: 8.5.0
 ```
 

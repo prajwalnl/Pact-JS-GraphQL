@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "consumer": "nyc --reporter=text-summary mocha src/consumer.spec.ts",
-    "provider": "nyc --reporter=text-summary mocha -t 30000 src/provider.spec.ts",
+    "consumer": "mocha src/consumer.spec.ts",
+    "provider": "mocha -t 30000 src/provider.spec.ts",
     "test": "npm run consumer && npm run provider"
   },
   "dependencies": {
@@ -9,27 +9,24 @@
     "@pact-foundation/pact": "^9.17.2",
     "@types/chai": "^4.2.0",
     "@types/chai-as-promised": "0.0.31",
-    "@types/express-graphql": "0.8.0",
     "@types/mocha": "^2.2.48",
-    "@types/node": "^8.0.24",
+    "@types/node": "^8.10.66",
     "apollo-boost": "0.4.8",
     "apollo-cache-inmemory": "^1.6.6",
-    "apollo-server-express": "^2.14.2",
     "body-parser": "^1.18.2",
     "chai": "^4.2.0",
     "chai-as-promised": "^7.1.1",
     "express": "^4.16.3",
     "express-graphql": "0.8.0",
-    "graphql": "^14.5.3",
+    "graphql": "^14.7.0",
     "graphql-request": "^4.2.0",
     "graphql-tag": "^2.10.1",
-    "graphql-tools": "^4.0.5",
+    "graphql-tools": "^8.2.5",
     "lodash": "^4.17.21",
     "mocha": "^9.2.0",
     "node-fetch": "^2.6.7",
-    "nyc": "^15.1.0",
-    "rimraf": "^2.6.2",
+    "rimraf": "^2.7.1",
     "ts-node": "^3.3.0",
-    "typescript": "^3.3.3"
+    "typescript": "^3.9.10"
   }
 }
