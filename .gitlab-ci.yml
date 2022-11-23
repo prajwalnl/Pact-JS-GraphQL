@@ -1,6 +1,5 @@
 stages:
   - build
-  - test
 
 docker-build:
   stage: build
@@ -21,16 +20,3 @@ docker-build:
     - docker push $CI_REGISTRY_IMAGE:latest
   only:
     - docker-image
-
-Pact-GraphQL:
-  stage: test
-  image: registry.gitlab.com/prajwalnl7/pact-js-graphql:latest
-  script:
-    - npm install
-    - npm run consumer
-    - npm run provider
-  artifacts:
-    when: always
-    paths:
-      - src/pacts
-      - src/logs
