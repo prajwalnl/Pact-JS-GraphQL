@@ -29,10 +29,12 @@ Pact-GraphQL:
     - npm install
     - npm run consumer
     - npm run provider
-  artifacts:
-    rules:
-    - if: $CI_COMMIT_BRANCH == docker-image
+  rules:
+    - if: $CI_COMMIT_BRANCH == "docker-image"
       when: never
+  artifacts:
+    when: always
     paths:
       - src/pacts
       - src/logs
+
